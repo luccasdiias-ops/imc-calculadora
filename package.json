@@ -1,0 +1,14 @@
+{
+  "name": "testecopilot-auth",
+  "version": "1.0.0",
+  "type": "commonjs",
+  "main": "auth.js",
+  "scripts": {
+    "start": "node auth.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.0",
+    "validator": "^13.9.0"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+npm-debug.log*
+yarn-error.log*
+.git_status.txt
+git_status_ascii.txt
